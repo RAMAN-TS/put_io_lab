@@ -41,7 +41,8 @@
 | subscriberPaysNothing | 0 | Pominąć. Test jest poprawny, ale taki przypadek już istnieje. |
 
 - Błędna cena, którą przepuściłaby słaba asercja: np. 5900 zamiast 4300 w teście goldGetsDiscount.
-- Dodany przypadek lub istniejące testy sprawdzające te same zachowania: przypadki 5000 SILVER false oraz 6000 GOLD true już istnieją. Należy dodać dokładny test dla 6000 GOLD false.
+- Dodany przypadek lub istniejące testy sprawdzające te same zachowania: przypadki 5000 SILVER false oraz 6000 GOLD true już istniały. Dodano test dla 6000 GOLD false z oczekiwanym wynikiem 4300.
+
 
 ## Mockito
 
